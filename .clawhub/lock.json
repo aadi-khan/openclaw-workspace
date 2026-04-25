@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "skills": {
+    "humanize": {
+      "version": "1.0.0",
+      "installedAt": 1777148925776
+    },
+    "frontend": {
+      "version": "1.0.2",
+      "installedAt": 1777148934835
+    },
+    "web": {
+      "version": "1.0.0",
+      "installedAt": 1777148939483
+    },
+    "github": {
+      "version": "1.0.0",
+      "installedAt": 1777148947698
+    },
+    "kotlin": {
+      "version": "1.0.1",
+      "installedAt": 1777149077379
+    },
+    "android-native-dev": {
+      "version": "1.0.0",
+      "installedAt": 1777149083010
+    },
+    "video-editing-with-openshot": {
+      "version": "1.0.0",
+      "installedAt": 1777149087278
+    },
+    "video-editing-generator": {
+      "version": "1.0.0",
+      "installedAt": 1777149091541
+    },
+    "mobile": {
+      "version": "1.0.0",
+      "installedAt": 1777149100530
+    },
+    "mobile-responsive": {
+      "version": "1.0.0",
+      "installedAt": 1777149105178
+    },
+    "ui-ux-design": {
+      "version": "1.0.0",
+      "installedAt": 1777149128206
+    },
+    "superdesign": {
+      "version": "1.0.0",
+      "installedAt": 1777149132241
+    },
+    "eb-senior-backend": {
+      "version": "1.0.0",
+      "installedAt": 1777149632707
+    },
+    "nodejs-patterns": {
+      "version": "1.0.0",
+      "installedAt": 1777149637821
+    },
+    "backend": {
+      "version": "1.0.0",
+      "installedAt": 1777149642895
+    },
+    "devops": {
+      "version": "1.0.0",
+      "installedAt": 1777149650165
+    },
+    "eb-devops-deploy": {
+      "version": "1.0.0",
+      "installedAt": 1777149654879
+    },
+    "devops-automation-pack": {
+      "version": "1.0.0",
+      "installedAt": 1777149659360
+    },
+    "docker-skill": {
+      "version": "1.0.0",
+      "installedAt": 1777149667886
+    },
+    "docker-compose": {
+      "version": "1.0.0",
+      "installedAt": 1777149672312
+    },
+    "db": {
+      "version": "1.0.0",
+      "installedAt": 1777149676710
+    },
+    "database-designer": {
+      "version": "2.1.1",
+      "installedAt": 1777149682622
+    },
+    "firecrawl-scrape-cn": {
+      "version": "1.0.0",
+      "installedAt": 1777149691359
+    },
+    "crawl4ai-skill": {
+      "version": "1.0.10",
+      "installedAt": 1777149695846
+    },
+    "site-cloner": {
+      "version": "1.0.0",
+      "installedAt": 1777149700787
+    },
+    "minimax-fullstack-dev": {
+      "version": "1.0.0",
+      "installedAt": 1777149710176
+    },
+    "web-deploy-github": {
+      "version": "1.0.0",
+      "installedAt": 1777149716437
+    },
+    "obsidian": {
+      "version": "1.0.0",
+      "installedAt": 1777151695227
+    }
+  }
+}
